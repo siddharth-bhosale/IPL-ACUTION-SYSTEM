@@ -32,7 +32,7 @@ export const AuctionProvider = ({ children }) => {
   const [socket, setSocket] = useState(null);
 
   // Hardcoded server address
-  const serverAddress = '192.168.231.31:3001'; // Replace with your server address if different
+  const serverAddress = 'localhost:5000'; // Replace with your server address if different
 
   const sets = ['Icon', 'Batsman', 'Bowler', 'Keeper', 'All-Rounder', 'Unsold'];
 

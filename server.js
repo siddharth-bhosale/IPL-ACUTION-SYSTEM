@@ -283,7 +283,7 @@ const getBidStep = (amount) => {
   return bidIncrementRules[bidIncrementRules.length - 1].step;
 };
 
-const port = 3001;
+const port = 5000;
 server.listen(port, '0.0.0.0', () => {
   console.log(`Server running at http://0.0.0.0:${port}`);
   console.log('Socket.IO server is ready');
